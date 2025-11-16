@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevOps - servidor web Nginx con Docker</title>
+  <style>
+
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #e0eaff, #f5f8ff);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .container {
+      background: #fff;
+      border-radius: 25px;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+      display: flex;
+      max-width: 950px;
+      width: 90%;
+      overflow: hidden;
+      transform: scale(0.95);
+      opacity: 0;
+      animation: fadeInUp 1.2s ease forwards;
+    }
+
+    @keyframes fadeInUp {
+      0% { transform: translateY(50px) scale(0.95); opacity: 0; }
+      100% { transform: translateY(0) scale(1); opacity: 1; }
+    }
+
+    .image-section {
+      flex: 1;
+      background: radial-gradient(circle at top, #bcd4ff 0%, #e6efff 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .gear {
+      position: absolute;
+      border-radius: 50%;
+      border: 6px solid #1e40af;
+      border-top-color: transparent;
+      animation: rotate 8s linear infinite;
+    }
+
+    .gear.small {
+      width: 60px;
+      height: 60px;
+      top: 20%;
+      left: 25%;
+      animation-duration: 5s;
+    }
+
+    .gear.medium {
+      width: 100px;
+      height: 100px;
+      bottom: 15%;
+      right: 20%;
+      animation-duration: 9s;
+    }
+
+    @keyframes rotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .rocket {
+      width: 150px;
+      z-index: 2;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0); }
+    }
+
+    .text-section {
+      flex: 1;
+      padding: 50px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      animation: slideIn 1.3s ease forwards;
+    }
+
+    @keyframes slideIn {
+      0% { opacity: 0; transform: translateX(40px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+
+    h1 {
+      font-size: 30px;
+      color: #1e3a8a;
+      margin-bottom: 25px;
+      line-height: 1.4;
+      font-weight: 700;
+    }
+
+    p {
+      font-size: 16px;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    strong {
+      color: #1e40af;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #1a1a1a;
+      color: white;
+      padding: 12px;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      font-size: 14px;
+      letter-spacing: 0.5px;
+    }
+
+    @media (max-width: 768px) {
+      .container { flex-direction: column; }
+      .text-section { padding: 30px; text-align: center; }
+      .rocket { width: 120px; }
+      .gear.small { left: 15%; }
+      .gear.medium { right: 15%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="image-section">
+      <div class="gear small"></div>
+      <div class="gear medium"></div>
+      <img class="rocket" src="https://cdn-icons-png.flaticon.com/512/4729/4729473.png" alt="Cohete DevOps">
+    </div>
+
+    <div class="text-section">
+      <h1>DevOps<br>Hola Mundo:<br> servidor web Nginx con Docker</h1>
+      <p>
+        <strong>Nombre:</strong> José Raúl<br>
+        <strong>Matrícula:</strong> 2023-1034<br>
+        <strong>Materia:</strong>Electiva 2<br>
+        <strong>Profesor:</strong> Elvys Cruz<br>
+        <strong>Fecha:</strong> 09/10/2025
+      </p>
+    </div>
+  </div>
+
+  <footer>
+    Proyecto DevOps — con GitHub Actions & Surge.sh
+  </footer>
+</body>
+</html>
